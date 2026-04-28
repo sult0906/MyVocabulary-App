@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyVocab</string>
+    <string name="product_name">Vocabulary Master</string>
+    <string name="remote_vocabulary_credit">在线词库来源：KyleBing/english-vocabulary</string>
+</resources>

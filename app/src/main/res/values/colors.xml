@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#F6F8FB</color>
+    <color name="app_background_end">#FBFCFF</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_soft">#EAF2FF</color>
+    <color name="ink">#14213D</color>
+    <color name="deep_ink">#07122F</color>
+    <color name="muted_text">#667085</color>
+    <color name="primary_blue">#2563EB</color>
+    <color name="bright_blue">#2F80FF</color>
+    <color name="brand_purple">#7C3AED</color>
+    <color name="primary_teal">#14B8A6</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_orange">#F97316</color>
+    <color name="accent_rose">#EF476F</color>
+    <color name="accent_green">#22C55E</color>
+    <color name="soft_blue">#EEF5FF</color>
+    <color name="soft_teal">#ECFBF8</color>
+    <color name="soft_purple">#F4EEFF</color>
+    <color name="soft_orange">#FFF5EA</color>
+    <color name="line">#D7DEE8</color>
+    <color name="line_blue">#A9C9FF</color>
+    <color name="line_purple">#C5A8FF</color>
+    <color name="quiet_blue">#DFEAFF</color>
+    <color name="button_disabled">#CBD5E1</color>
+    <color name="button_disabled_text">#9AA7B7</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
